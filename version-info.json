@@ -1,0 +1,19 @@
+{
+    "last_update_time": "20261222",
+    "releases": [
+        {
+            "code": "Singularity",
+            "major_number": "1",
+            "update_version": [
+                {
+                    "version": "1.0.0-20261217",
+                    "package_name": "null"
+                },
+                {
+                    "version": "1.0.0-20261225",
+                    "package_name": "XJ380_UpdatePackage_100_20261225.xup"
+                }
+            ]
+        }
+    ]
+}
