@@ -7,11 +7,13 @@
             "update_version": [
                 {
                     "version": "1.0.0-20261217",
+                    "release_time": "20261217",
                     "package_name": "null"
                 },
                 {
-                    "version": "1.0.0-20261225",
-                    "package_name": "XJ380_UpdatePackage_100_20261225.xup"
+                    "version": "1.0.2701-00",
+                    "release_time": "20270101",
+                    "package_name": "XJ380_UpdatePackage_102701_00.xup"
                 }
             ]
         }
