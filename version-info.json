@@ -8,11 +8,13 @@
                 {
                     "version": "1.0.0-20261217",
                     "release_time": "20261217",
+                    "min_from": "1.0.0-20261217",
                     "package_name": "null"
                 },
                 {
                     "version": "1.0.2701-00",
                     "release_time": "20270101",
+                    "min_from": "1.0.0-20261217",
                     "package_name": "XJ380_UpdatePackage_102701_00.xup"
                 }
             ]
